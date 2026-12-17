@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "total_samples": 15840,
+  "classes": 12,
+  "snr_levels_db": [
+    -20,
+    -19,
+    -18,
+    -17,
+    -16,
+    -15,
+    -14,
+    -13,
+    -12,
+    -11,
+    -10
+  ],
+  "split_sources_per_class": {
+    "train": 84,
+    "validation": 18,
+    "test": 18
+  },
+  "source_overlap_across_splits": false,
+  "all_finite": true,
+  "checks": [
+    "class/SNR balance",
+    "source-group split",
+    "array shape and labels",
+    "finite values",
+    "measured SNR within 0.02 dB",
+    "Costas displacement property"
+  ],
+  "splits": {
+    "train": {
+      "samples": 11088,
+      "classes": 12,
+      "snr_levels": 11,
+      "max_snr_error_db": 4.83031321607541e-08,
+      "shape": [
+        11088,
+        2,
+        1024
+      ]
+    },
+    "validation": {
+      "samples": 2376,
+      "classes": 12,
+      "snr_levels": 11,
+      "max_snr_error_db": 7.088075193451004e-08,
+      "shape": [
+        2376,
+        2,
+        1024
+      ]
+    },
+    "test": {
+      "samples": 2376,
+      "classes": 12,
+      "snr_levels": 11,
+      "max_snr_error_db": 3.765591571891491e-08,
+      "shape": [
+        2376,
+        2,
+        1024
+      ]
+    }
+  }
+}

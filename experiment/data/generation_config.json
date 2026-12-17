@@ -1,0 +1,53 @@
+{
+  "generator": "coursework_lpi_dataset.py",
+  "upstream_waveform_source": "BRSR-DataGen/python/brsr_datagen/waveforms.py",
+  "upstream_license": "MIT",
+  "seed": 20261205,
+  "classes": [
+    "LFM",
+    "Costas",
+    "BPSK",
+    "Frank",
+    "P1",
+    "P2",
+    "P3",
+    "P4",
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "class_note": "BPSK uses Barker phase codes in the upstream waveform implementation.",
+  "snr_levels_db": [
+    -20,
+    -19,
+    -18,
+    -17,
+    -16,
+    -15,
+    -14,
+    -13,
+    -12,
+    -11,
+    -10
+  ],
+  "clean_realizations_per_class": 120,
+  "split_realizations_per_class": {
+    "train": 84,
+    "validation": 18,
+    "test": 18
+  },
+  "samples_per_class_per_snr": {
+    "train": 84,
+    "validation": 18,
+    "test": 18
+  },
+  "signal_samples": 1024,
+  "sampling_rate_hz": 100000000.0,
+  "channel": "unit-power complex baseband with circular complex AWGN only",
+  "snr_convention": "measured from clean signal power divided by added noise power; noise is normalized to exact sample SNR",
+  "costas_note": "valid Costas arrays enumerated and selected for orders 3, 4, and 5",
+  "lfm_note": "unit-amplitude phase convention (legacy amplitude bug disabled)",
+  "split_note": "all SNR variants of each clean source_id remain in exactly one split",
+  "storage": "one compressed NumPy NPZ per split, clean_sources.npz, and manifest.csv"
+}

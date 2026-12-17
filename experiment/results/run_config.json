@@ -1,0 +1,13 @@
+{
+  "models": [
+    "real_cnn",
+    "complex_cnn",
+    "complex_hso",
+    "hybrid_snr"
+  ],
+  "seed": 2026,
+  "epochs": 12,
+  "batch_size": 128,
+  "patience": 3,
+  "outdir": "work\\experiment\\results_v3"
+}
